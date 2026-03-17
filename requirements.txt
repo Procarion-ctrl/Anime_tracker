@@ -1,0 +1,10 @@
+behave
+fastapi
+pytest
+httpx
+dotenv
+annotated-doc
+pydantic
+starlette
+typing-extensions
+sqlalchemy
